@@ -5,4 +5,4 @@ sources:
     schema: your_source_schema    # replace with your Snowflake schema where you load data
     tables:
       - name: customer
-      - name: order
+      - name: order_detail

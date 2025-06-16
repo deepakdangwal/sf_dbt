@@ -4,17 +4,17 @@ my_dbt_profile:
     dev:
       type: snowflake
       role: accountadmin
-      database: your_dev_db
-      warehouse: your_warehouse
-      schema: your_dev_schema
+      database: DEV_MART
+      warehouse: COMPUTE_WH
+      schema: dbo
       threads: 1
       client_session_keep_alive: False
 
     prod:
       type: snowflake
       role: accountadmin
-      database: your_prod_db
-      warehouse: your_warehouse
-      schema: your_prod_schema
+      database: PROD_MART
+      warehouse: COMPUTE_WH
+      schema: dbo
       threads: 1
       client_session_keep_alive: False
