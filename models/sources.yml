@@ -1,0 +1,8 @@
+version: 2
+
+sources:
+  - name: raw_data
+    schema: your_source_schema    # replace with your Snowflake schema where you load data
+    tables:
+      - name: customer
+      - name: order
