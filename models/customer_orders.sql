@@ -3,7 +3,7 @@ with customers as (
 ),
 
 orders as (
-    select * from {{ source('raw_data', 'order') }}
+    select * from {{ source('raw_data', 'order_detail') }}
 )
 
 select
